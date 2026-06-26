@@ -119,10 +119,7 @@ const MyTrips = () => {
               {new Date(trip.createdAt).toLocaleDateString()}
             </p>
 
-            <p>
-              <strong>Share ID:</strong>{" "}
-              {trip.shareId || "No Share ID"}
-            </p>
+            
 
             <div
               style={{
